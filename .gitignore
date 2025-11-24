@@ -1,0 +1,50 @@
+ 
+# Python
+__pycache__/
+*.pyc
+
+# Entorno virtual
+venv/
+env/
+
+# Modelos y archivos pesados
+*.h5
+*.keras
+*.tflite
+*.ckpt
+*.pth
+*.pt
+*.weights
+*.onnx
+
+# Archivos binarios grandes
+*.dll
+*.pyd
+*.lib
+
+# Carpeta de modelos
+models/
+
+# Node
+node_modules/
+build/
+dist/
+
+# React build
+frontend/build/
+
+# Logs
+*.log
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Otros
+*.zip
+*.tar
+*.gz
